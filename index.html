@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>PhishGuard Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🛡️ PhishGuard Pro</h1>
+    <p>Interactive Phishing Awareness Simulator</p>
+
+    <div class="card">
+        <h2>Email Simulation</h2>
+        <p id="question">
+            Dear User, your bank account is blocked.  
+            Click here immediately:  
+            <br><b>www.sbic-security-login.xyz</b>
+        </p>
+
+        <button onclick="checkAnswer(true)">Phishing</button>
+        <button onclick="checkAnswer(false)">Safe</button>
+
+        <p id="result"></p>
+    </div>
+
+    <div class="tips">
+        <h3>How to Detect Phishing</h3>
+        <ul>
+            <li>Check suspicious URLs</li>
+            <li>Beware of urgency</li>
+            <li>Look for grammar mistakes</li>
+            <li>Verify sender identity</li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
